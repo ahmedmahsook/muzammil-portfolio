@@ -21,7 +21,7 @@ window.PORTFOLIO_PROJECTS = [
     title: "Project 02",
     category: "Social Promo",
     description: "Clean social video cut focused on visual rhythm, smooth transitions, and engaging motion.",
-    videoUrl: "https://res.cloudinary.com/driapshxj/video/upload/v1794840561/friend-portfolio/videos/test_video_sample.mp4",
+    videoUrl: "https://res.cloudinary.com/ojmsmqfj/video/upload/v1796914908/PA_final_out_prob3.mp4",
     thumbnailUrl: "https://res.cloudinary.com/driapshxj/video/upload/f_auto,q_auto,so_1/v1/friend-portfolio/videos/test_video_sample.jpg",
     tags: ["Social", "Motion", "Dynamic Cut"],
     aspectRatio: "9:16",
