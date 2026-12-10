@@ -10,7 +10,7 @@ window.PORTFOLIO_PROJECTS = [
     title: "Project 01",
     category: "Short-Form Reel",
     description: "High-energy vertical edit featuring dynamic pacing, rhythmic cuts, and synchronized sound design.",
-    videoUrl: "https://res.cloudinary.com/driapshxj/video/upload/v1794840773/friend-portfolio/videos/project_video_01.mp4",
+    videoUrl: "https://res.cloudinary.com/ojmsmqfj/video/upload/v1796914346/conaco_prob3.mp4",
     thumbnailUrl: "https://res.cloudinary.com/driapshxj/video/upload/f_auto,q_auto,so_1/v1/friend-portfolio/videos/project_video_01.jpg",
     tags: ["9:16 Reel", "Pacing", "Sound Design"],
     aspectRatio: "9:16",
